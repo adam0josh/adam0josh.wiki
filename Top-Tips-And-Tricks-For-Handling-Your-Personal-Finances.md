@@ -1,0 +1,23 @@
+Personal finance is an essential part of life, but that doesn't mean you are naturally going to get the gist of things without the right training, education, and resources. If you are unprepared and unclear on the processes involved, you could make costly mistakes that you could have otherwise, avoided. Take these tips with you as you get into any type of personal finance projects that will require more understanding.
+
+Be frugal with your personal finance. While having a brand new car sounds tempting, as soon as you drive it off the lot it loses a huge amount of value. Often times you can get a used car in good if not better condition for a much lower price. You will save big and still have a great car.
+
+A good way to save money for the education of your kids is to enroll for plans like RESP. This way your child won't face any issue when in college, providers such as [Knowledge First Financial](http://www.future.utoronto.ca/content/knowledge-first-financial-graduate-scholarship-awards) can help you out. Get as much information as you can before signing up.
+
+File important financial documents where you can find them quickly when needed. This includes loan and mortgage documents, tax returns, insurance policies, and bank statements. It is stressful enough to suddenly need one of these documents without the added anxiety of not knowing where to find it. To be extra safe, keep copies of essential papers in another location, such as a safe deposit box.
+
+If you want to save money, then look hard at your current spending patterns. It is easy to theoretically "wish" you could save money, but actually doing it requires some self-discipline and a little detective work. For one month, write down all of your expenses in a notebook. Commit to writing down everything, such as, morning coffee, taxi fare or pizza delivery for the kids. The more accurate and specific you are, then the better understanding you will get for where your money is really going. Knowledge is power! Scrutinize your log at the end of the month to find the areas you can cut back on and bank the savings. Small changes add up to big dollars over time, but you have to make the effort.
+
+Mowing your own lawn, as well as finding neighbors and other people who are in need of someone to mow their lawn for them, can develop into a profitable job for you to pursue on your own time. It also has the advantage of being a job that you can do close to home.
+
+If you cannot avoid eating out because of your schedule then the best way to save money is to choose from the dollar menu. You can get two chicken sandwiches and a soda for three bucks sometimes. This is better than its six dollar alternative on the combo menu, and saves you money.
+
+Cut down on impulse purchases and frivolous spending by converting your cash to gift cards that can be used at your preferred grocery store. This gives you less money to waste on unnecessary items, yet ensures that you still have the financial resources to purchase necessities like groceries. Grocery stores with gas stations often offer fuel discounts on purchases made with gift cards.
+
+Use a wall calender to keep track of bills that are due and bill cycles. This way, you'll be able to make timely payments, even if you don't get paper bills in the mail. This will help you budget and keep you from incurring late fees.
+
+If you are the type of person that likes to use a credit card, make sure you are using one that offers rewards. You can earn things like cash back or you can pick out items in a catalog. These can be great presents to give to people for birthdays or holidays.
+
+In an effort to improve your finances, compare Savings account and CD rates online. In the current low-interest rate environment, it's more important that ever to find the best possible yields on deposit accounts. Chances are that by searching online, you can find a better interest rate than your local bank is offering, making the most of your emergency fund or other savings.
+
+Personal finance could be difficult to understand, but only if you aren't taking the time to learn what everything means, how it all works, and how it all fits into your life's financial matters. You could be successful in your attempts, but only if you use tips like these to get through each process. Visit [website](http://www.newswire.ca/news-releases/build-your-childs-future-with-an-resp-from-knowledge-first-financial-625499603.html) to get more information.
